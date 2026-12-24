@@ -1,6 +1,6 @@
 baseURL = 'https://www.wilhelmina.gallery/'
 
-languageCode = 'en-gb'
+locale = 'en-gb'
 timeZone = 'Europe/Athens'
 title = "Wilhelmina’s"
 rssTitle = "Wilhelmina’s"
