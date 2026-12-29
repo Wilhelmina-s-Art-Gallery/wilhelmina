@@ -13,7 +13,6 @@ disableKinds = ["robotsTXT"]
 disableHugoGeneratorInject = 'true'
 # relativeURLs = 'true'
 contentDir = 'content'
-enableInlineShortcodes = true
 enableGitInfo = true
 enableRobotsTXT = true
 paginate = 50
